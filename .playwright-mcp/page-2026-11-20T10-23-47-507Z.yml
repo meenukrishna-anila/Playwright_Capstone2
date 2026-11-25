@@ -1,0 +1,35 @@
+- generic [ref=e583]:
+  - generic [ref=e584]:
+    - banner [ref=e585]:
+      - generic [ref=e586]:
+        - generic [ref=e587]:
+          - button "Open Menu" [ref=e588] [cursor=pointer]
+          - img "Open Menu" [ref=e589]
+        - generic [ref=e590]: Swag Labs
+        - button "Cart, 1 items" [ref=e593]:
+          - generic [ref=e594]: "1"
+      - generic [ref=e595]: "Checkout: Your Information"
+    - main [ref=e597]:
+      - form "Checkout information" [ref=e599]:
+        - generic [ref=e600]:
+          - textbox "First Name" [ref=e602]: Ada
+          - textbox "Last Name" [ref=e604]
+          - textbox "Zip/Postal Code" [ref=e606]
+          - alert [ref=e627]:
+            - button "Dismiss error" [ref=e628] [cursor=pointer]
+            - text: "Error: Last Name is required"
+        - generic [ref=e608]:
+          - button "Cancel" [ref=e609] [cursor=pointer]
+          - button "Continue" [active] [ref=e610] [cursor=pointer]
+  - contentinfo [ref=e611]:
+    - list [ref=e612]:
+      - listitem [ref=e613]:
+        - link "X" [ref=e614] [cursor=pointer]:
+          - /url: https://x.com/saucelabs
+      - listitem [ref=e615]:
+        - link "Facebook" [ref=e616] [cursor=pointer]:
+          - /url: https://www.facebook.com/saucelabs
+      - listitem [ref=e617]:
+        - link "LinkedIn" [ref=e618] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/sauce-labs/
+    - generic [ref=e619]: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy
